@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: employee-tracker
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/employeeTracker
+    username: teju
+    password: tejasVish
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        default_schema: employeetracker
+    show-sql: true
+
+  flyway:
+    enabled: true
+    schemas: employeetracker
+    baseline-on-migrate: true
